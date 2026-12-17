@@ -1,0 +1,74 @@
+:root {
+--teal: #0F5C66;
+--teal-dark: #0A424A;
+--oxblood: #6B1D2A;
+--oxblood-light: #872838;
+--cream: #F5F1E8;
+--cream-dark: #EBE5D7;
+--charcoal: #23292E;
+--amber: #D4A037;
+}
+
+html {
+scroll-behavior: smooth;
+}
+
+body {
+font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+background-color: var(--cream);
+color: var(--charcoal);
+overflow-x: hidden;
+}
+
+.font-display {
+font-family: 'Space Grotesk', 'Plus Jakarta Sans', sans-serif;
+}
+
+@keyframes floatSlow {
+0%, 100% {
+transform: translateY(0px);
+}
+50% {
+transform: translateY(6px);
+}
+}
+
+.animate-float {
+animation: floatSlow 2.4s ease-in-out infinite;
+}
+
+/* Smooth reveal for milestone cards */
+.reveal-card {
+opacity: 0;
+transform: translateY(2rem);
+transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+}
+
+.reveal-card.is-visible {
+opacity: 1;
+transform: translateY(0);
+}
+
+/* Header theme states */
+header.theme-hero {
+background-color: rgba(15, 92, 102, 0.85);
+border-color: rgba(245, 241, 232, 0.14);
+color: var(--cream);
+}
+
+header.theme-stop {
+background-color: rgba(245, 241, 232, 0.92);
+border-color: rgba(15, 92, 102, 0.15);
+color: var(--charcoal);
+}
+
+header.theme-closing {
+background-color: rgba(35, 41, 46, 0.9);
+border-color: rgba(245, 241, 232, 0.14);
+color: var(--cream);
+}
+
+.selection-oxblood::selection {
+background-color: var(--oxblood);
+color: var(--cream);
+}
